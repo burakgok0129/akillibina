@@ -1,0 +1,5 @@
+C:\Users\WİN11\Source\Repos\AkilliBinaSimulatoru\Akıllı\obj\Debug\Akıllı.csproj.AssemblyReference.cache
+C:\Users\WİN11\Source\Repos\AkilliBinaSimulatoru\Akıllı\obj\Debug\AkilliBinaSimulatoru.Form1.resources
+C:\Users\WİN11\Source\Repos\AkilliBinaSimulatoru\Akıllı\obj\Debug\Akıllı.Properties.Resources.resources
+C:\Users\WİN11\Source\Repos\AkilliBinaSimulatoru\Akıllı\obj\Debug\Akıllı.csproj.GenerateResource.cache
+C:\Users\WİN11\Source\Repos\AkilliBinaSimulatoru\Akıllı\obj\Debug\Akıllı.csproj.CoreCompileInputs.cache
